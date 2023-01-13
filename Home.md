@@ -1,5 +1,5 @@
 Welcome to the Dithcord wiki!
 
-Useful Links
+Useful Links:
 * [[Features]]
 * [[User Stories]]
