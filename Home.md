@@ -1,4 +1,4 @@
 Welcome to the Dithcord wiki!
 
-[[User Stories]]
-[[Features]]
+## [[User Stories]]
+## [[Features]]
