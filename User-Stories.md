@@ -1,1 +1,10 @@
-[[https://github.com/EthanSafari/Dithcord/blob/master/Dithcord.User.Stories.pdf]]
+![Dithcord User Stories-01](https://user-images.githubusercontent.com/108039296/212433055-f3fead98-75d0-4a98-90e2-0d68925ac871.jpg)
+![Dithcord User Stories-02](https://user-images.githubusercontent.com/108039296/212433060-6018bdef-3c35-4f97-bde6-6db5a7bb91e7.jpg)
+![Dithcord User Stories-03](https://user-images.githubusercontent.com/108039296/212433062-5e58c821-6d62-4751-a133-b3267b37fb94.jpg)
+![Dithcord User Stories-04](https://user-images.githubusercontent.com/108039296/212433063-8ea8f3d0-053c-4bbd-8355-bc27ba0371de.jpg)
+![Dithcord User Stories-05](https://user-images.githubusercontent.com/108039296/212433065-e278e1ac-3d2d-45f5-891b-56787ee8dc3e.jpg)
+![Dithcord User Stories-06](https://user-images.githubusercontent.com/108039296/212433066-cd6d696a-1eba-45a0-b2d8-ef1f99e5223b.jpg)
+![Dithcord User Stories-07](https://user-images.githubusercontent.com/108039296/212433067-6f7647d0-2251-4bd0-9311-9c6d28bae599.jpg)
+![Dithcord User Stories-08](https://user-images.githubusercontent.com/108039296/212433069-534cb525-a1d8-4144-ac28-18d133213962.jpg)
+![Dithcord User Stories-09](https://user-images.githubusercontent.com/108039296/212433072-d6164503-f697-4da2-be89-6fb3635a8f49.jpg)
+![Dithcord User Stories-10](https://user-images.githubusercontent.com/108039296/212433074-3c3b0902-8db0-43e6-afa8-66a1632f9ba7.jpg)
