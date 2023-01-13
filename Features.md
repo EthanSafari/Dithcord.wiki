@@ -23,7 +23,7 @@ Dithcord, a Discord clone inspired by Mike Tyson, is a website for users to crea
 * Users belonging to the server should see a list of available channels in the server sidebar.
 * Users belonging to the server should be able to enter a channel, see its messages and post new messages.
 
-## 4. Server Messaging:
+## 4. Channel Messaging:
 
 * Registered Users can send messages within the servers that they are a part of, edit the message and delete the message.
 * Registered users will see the list of server messages when clicking on one of the servers they belong to.
